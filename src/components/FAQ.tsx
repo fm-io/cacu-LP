@@ -1,3 +1,4 @@
+
 import React, { useState, useRef } from "react";
 import { IoAdd, IoClose } from "react-icons/io5";
 import PricingSection from "./PricingSection";
@@ -123,6 +124,7 @@ const AccordionItem = ({
         </div>
       </div>
     </div>
+
   );
 };
 

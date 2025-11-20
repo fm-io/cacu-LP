@@ -1,3 +1,4 @@
+
 import React from "react";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaLinkedin, FaInstagram } from "react-icons/fa";
@@ -90,6 +91,8 @@ const Footer: React.FC = () => {
         <p className="text-[#7F7F7F] text-lg mt-10">
           © 2025 CACU. All rights reserved.
         </p>
+
+
 
       </div>
     </footer>

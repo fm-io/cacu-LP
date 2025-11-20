@@ -1,3 +1,4 @@
+
 import React from "react";
 
 // IMPORT IMAGES
@@ -54,6 +55,9 @@ const Features: React.FC = () => {
 
       </div>
     </div>
+
+
+
   );
 };
 

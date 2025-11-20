@@ -58,4 +58,6 @@ const WaitlistForm: React.FC = () => {
   );
 };
 
+
 export default WaitlistForm;
+

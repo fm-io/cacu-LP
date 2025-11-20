@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from "react";
 import { HiOutlineMenu, HiX } from "react-icons/hi"; // hamburger + close
 
@@ -78,6 +79,9 @@ const Header: React.FC = () => {
           </button>
         </div>
       )}
+
+
+
     </header>
   );
 };
